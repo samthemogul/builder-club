@@ -1,0 +1,10 @@
+{
+  "name": "builder-club",
+  "description": "Skills and MCP servers from the Claude Builder Club workshop",
+  "version": "1.0.0",
+  "author": {
+    "name": "Samuel Emeka"
+  },
+  "repository": "https://github.com/mubbyCoders/builder-club",
+  "license": "MIT"
+}

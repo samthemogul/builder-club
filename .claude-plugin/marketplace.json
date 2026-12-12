@@ -1,0 +1,14 @@
+{
+  "name": "builder-club-marketplace",
+  "description": "Plugins from the Claude Builder Club workshop",
+  "owner": {
+    "name": "Samuel Emeka"
+  },
+  "plugins": [
+    {
+      "name": "builder-club",
+      "source": "./",
+      "description": "Workshop skills plus Context7 docs MCP"
+    }
+  ]
+}
